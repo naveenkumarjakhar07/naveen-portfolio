@@ -1,0 +1,48 @@
+//import java.util.Arrays;
+//import java.util.List;
+//public class WildcardDemo{
+//    public static void printList(List<?> list) {
+//        for (Object obj : list)
+//        System.out.println(obj);
+//    }
+//    public static void main(String[] args) {
+//        List<String>strList = Array.asList("Hello","lets","enjoy");
+//        List<Integer>intlist = Arrays.aslist(1,2,3);
+//        printList(strList);
+//        printList(intlist);
+//    }
+//}
+
+
+
+
+
+import java.util.Arrays;
+import java.util.List;
+public class SumUtil{
+    public static double sum(List<? extends Number> list){
+        double sum = 0.0;
+        for(Number n : list) {
+            sum += n.doubleValue();
+        } return sum;
+    }
+    public static void main(String[] args){
+        List<Integer> i = Arrays.asList(1,2,3);
+        System.out.println("Sum: " + sum(i));
+        List<Double> dList = Arrays.asList(1.34,2.96,3.05);
+        System.out.println("Sum: " + sum(dList));
+        List<String> sl = Arrays.asList("Hello", "lets", "enjoy");
+        System.out.println("Sum: " + sum(sl));
+    }
+}
+
+
+
+
+
+
+
+
+
+create a basic HTML page with a heading, paragraph, and an image.Style the heading using an
+external CSS file and give it a border using the CSS Box Model.

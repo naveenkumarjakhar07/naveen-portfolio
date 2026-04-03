@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Use same head content as other pages -->
+    <title>AGRI TECH - Equipment Rental</title>
+    <style>
+        .rental-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+        }
+        .rental-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            padding: 15px;
+            transition: transform 0.3s;
+        }
+        .rental-card:hover {
+            transform: translateY(-5px);
+        }
+        .rental-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .rental-price {
+            color: #2E7D32;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .rental-btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Include the same header as other pages -->
+
+    <div class="rental-container">
+        <div class="rental-card">
+            <img src="images/rentals/tractor.jpg" alt="Tractor">
+            <h3>Mahindra 575 DI</h3>
+            <p>45 HP | 4WD | 8 Forward + 2 Reverse Gears</p>
+            <p class="rental-price">₹1,500/day</p>
+            <p>Available in: Delhi, Haryana, Punjab</p>
+            <button class="rental-btn">Book Now</button>
+        </div>
+
+        <div class="rental-card">
+            <img src="images/rentals/harvester.jpg" alt="Harvester">
+            <h3>Combine Harvester</h3>
+            <p>For wheat, rice, and soybean harvesting</p>
+            <p class="rental-price">₹3,000/day</p>
+            <p>Available in: Punjab, Uttar Pradesh</p>
+            <button class="rental-btn">Book Now</button>
+        </div>
+
+        <div class="rental-card">
+            <img src="images/rentals/seed-drill.jpg" alt="Seed Drill">
+            <h3>Seed Drill Machine</h3>
+            <p>9 rows | Suitable for wheat, mustard, soybean</p>
+            <p class="rental-price">₹800/day</p>
+            <p>Available in: MP, Rajasthan, Gujarat</p>
+            <button class="rental-btn">Book Now</button>
+        </div>
+
+        <div class="rental-card">
+            <img src="images/rentals/rotavator.jpg" alt="Rotavator">
+            <h3>Rotavator</h3>
+            <p>5 feet working width | For soil preparation</p>
+            <p class="rental-price">₹1,200/day</p>
+            <p>Available in: Maharashtra, Karnataka</p>
+            <button class="rental-btn">Book Now</button>
+        </div>
+
+        <div class="rental-card">
+            <img src="images/rentals/sprayer.jpg" alt="Sprayer">
+            <h3>Boom Sprayer</h3>
+            <p>500 liter tank | 12m boom width</p>
+            <p class="rental-price">₹700/day</p>
+            <p>Available in: Tamil Nadu, Andhra</p>
+            <button class="rental-btn">Book Now</button>
+        </div>
+
+        <div class="rental-card">
+            <img src="images/rentals/irrigation.jpg" alt="Irrigation System">
+            <h3>Drip Irrigation Kit</h3>
+            <p>For 1 acre | Complete setup</p>
+            <p class="rental-price">₹2,500/month</p>
+            <p>Available in: All regions</p>
+            <button class="rental-btn">Book Now</button>
+        </div>
+    </div>
+
+    <!-- Include the same footer as other pages -->
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Use same head content as other pages -->
+    <title>AGRI TECH - Book Equipment</title>
+    <style>
+        .booking-form {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .submit-btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .equipment-details {
+            display: flex;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+        .equipment-details img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            margin-right: 20px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Include the same header as other pages -->
+
+    <div class="booking-form">
+        <h2>Book Equipment</h2>
+        
+        <div class="equipment-details">
+            <img src="./images/rental/hmt-tractor-5911.jpg" id="equipment-img" alt="Equipment">
+            <div>
+                <h3 id="equipment-name">hmt-tractor-5911</h3>
+                <p id="equipment-price">₹1,200/day</p>
+                <p id="equipment-location">Available in: Punjab, Haryana, Delhi</p>
+            </div>
+        </div>
+
+        <form action="rental-booking-handler.php" method="POST">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="form-group">
+                <label for="address">Farm Address</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="start-date">Start Date</label>
+                <input type="date" id="start-date" name="start-date" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="duration">Duration</label>
+                <select id="duration" name="duration" required>
+                    <option value="1">1 Day</option>
+                    <option value="7">1 Week</option>
+                    <option value="30">1 Month</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+            
+            <div class="form-group" id="custom-duration" style="display:none;">
+                <label for="end-date">End Date</label>
+                <input type="date" id="end-date" name="end-date">
+            </div>
+            
+            <button type="submit" class="submit-btn">Confirm Booking</button>
+        </form>
+    </div>
+
+
+
+
+    <div class="booking-form">
+        <h2>Book Equipment</h2>
+        
+        <div class="equipment-details">
+            <img src="./images/rental/855.png" id="equipment-img" alt="Equipment">
+            <div>
+                <h3 id="equipment-name">Swaraj 855</h3>
+                <p id="equipment-price">₹1,500/day</p>
+                <p id="equipment-location">Available in: Punjab, Haryana, Delhi</p>
+            </div>
+        </div>
+
+        <form action="rental-booking-handler.php" method="POST">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="form-group">
+                <label for="address">Farm Address</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="start-date">Start Date</label>
+                <input type="date" id="start-date" name="start-date" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="duration">Duration</label>
+                <select id="duration" name="duration" required>
+                    <option value="1">1 Day</option>
+                    <option value="7">1 Week</option>
+                    <option value="30">1 Month</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+            
+            <div class="form-group" id="custom-duration" style="display:none;">
+                <label for="end-date">End Date</label>
+                <input type="date" id="end-date" name="end-date">
+            </div>
+            
+            <button type="submit" class="submit-btn">Confirm Booking</button>
+        </form>
+    </div>
+
+
+
+    <div class="booking-form">
+        <h2>Book Equipment</h2>
+        
+        <div class="equipment-details">
+            <img src="./images/rental/ford.jpg" id="equipment-img" alt="Equipment">
+            <div>
+                <h3 id="equipment-name">Ford</h3>
+                <p id="equipment-price">₹1,500/day</p>
+                <p id="equipment-location">Available in: Punjab, Haryana, Delhi</p>
+            </div>
+        </div>
+
+        <form action="rental-booking-handler.php" method="POST">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="form-group">
+                <label for="address">Farm Address</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="start-date">Start Date</label>
+                <input type="date" id="start-date" name="start-date" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="duration">Duration</label>
+                <select id="duration" name="duration" required>
+                    <option value="1">1 Day</option>
+                    <option value="7">1 Week</option>
+                    <option value="30">1 Month</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+            
+            <div class="form-group" id="custom-duration" style="display:none;">
+                <label for="end-date">End Date</label>
+                <input type="date" id="end-date" name="end-date">
+            </div>
+            
+            <button type="submit" class="submit-btn">Confirm Booking</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('duration').addEventListener('change', function() {
+            if(this.value === 'custom') {
+                document.getElementById('custom-duration').style.display = 'block';
+            } else {
+                document.getElementById('custom-duration').style.display = 'none';
+            }
+        });
+    </script>
+
+    <!-- Include the same footer as other pages -->
+</body>
+</html>
